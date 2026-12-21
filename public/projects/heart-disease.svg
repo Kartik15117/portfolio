@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D101B" />
+      <stop offset="100%" stop-color="#080A11" />
+    </linearGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.4" r="0.55">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ecg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.4" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)" />
+  <rect width="800" height="500" fill="url(#glow2)" />
+  <g stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M160 0V500M320 0V500M480 0V500M640 0V500" />
+  </g>
+  <!-- Main Card -->
+  <rect x="74" y="54" width="652" height="392" rx="18" fill="#121622" fill-opacity="0.94" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.2" />
+  <text x="108" y="96" fill="#F8FAFC" font-family="sans-serif" font-size="16" font-weight="600">ML Exploration Pipeline</text>
+  <rect x="536" y="76" width="156" height="28" rx="14" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.4" />
+  <text x="614" y="94" text-anchor="middle" fill="#7DD3FC" font-family="monospace" font-size="10">EDUCATIONAL MINI-PROJECT</text>
+  <!-- Stylized ECG waveform -->
+  <rect x="108" y="122" width="584" height="126" rx="14" fill="#0C101B" stroke="#94A3B8" stroke-opacity="0.14" />
+  <path d="M126 188H230L252 188L268 158L286 218L304 140L322 222L338 188H430L452 188L468 164L486 210L504 146L522 214L538 188H674" stroke="url(#ecg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Pipeline stages -->
+  <rect x="108" y="278" width="132" height="126" rx="14" fill="#171C2B" stroke="#94A3B8" stroke-opacity="0.15" />
+  <text x="126" y="308" fill="#818CF8" font-family="monospace" font-size="11">01</text>
+  <text x="126" y="334" fill="#F1F5F9" font-family="sans-serif" font-size="13" font-weight="600">Health Data</text>
+  <text x="126" y="356" fill="#94A3B8" font-family="sans-serif" font-size="11">Input features</text>
+  <text x="126" y="372" fill="#94A3B8" font-family="sans-serif" font-size="11">exploration</text>
+
+  <path d="M244 341H256" stroke="#64748B" stroke-width="2" />
+  <rect x="260" y="278" width="132" height="126" rx="14" fill="#171C2B" stroke="#94A3B8" stroke-opacity="0.15" />
+  <text x="278" y="308" fill="#38BDF8" font-family="monospace" font-size="11">02</text>
+  <text x="278" y="334" fill="#F1F5F9" font-family="sans-serif" font-size="13" font-weight="600">Preprocess</text>
+  <text x="278" y="356" fill="#94A3B8" font-family="sans-serif" font-size="11">Python data</text>
+  <text x="278" y="372" fill="#94A3B8" font-family="sans-serif" font-size="11">preparation</text>
+
+  <path d="M396 341H408" stroke="#64748B" stroke-width="2" />
+  <rect x="412" y="278" width="132" height="126" rx="14" fill="#171C2B" stroke="#6366F1" stroke-opacity="0.4" />
+  <text x="430" y="308" fill="#A78BFA" font-family="monospace" font-size="11">03</text>
+  <text x="430" y="334" fill="#F1F5F9" font-family="sans-serif" font-size="13" font-weight="600">ML Model</text>
+  <text x="430" y="356" fill="#94A3B8" font-family="sans-serif" font-size="11">Supervised</text>
+  <text x="430" y="372" fill="#94A3B8" font-family="sans-serif" font-size="11">classification</text>
+
+  <path d="M548 341H560" stroke="#64748B" stroke-width="2" />
+  <rect x="564" y="278" width="128" height="126" rx="14" fill="#171C2B" stroke="#94A3B8" stroke-opacity="0.15" />
+  <text x="582" y="308" fill="#34D399" font-family="monospace" font-size="11">04</text>
+  <text x="582" y="334" fill="#F1F5F9" font-family="sans-serif" font-size="13" font-weight="600">Output</text>
+  <text x="582" y="356" fill="#94A3B8" font-family="sans-serif" font-size="11">Educational</text>
+  <text x="582" y="372" fill="#94A3B8" font-family="sans-serif" font-size="11">prediction</text>
+
+  <text x="400" y="428" text-anchor="middle" fill="#64748B" font-family="monospace" font-size="10">Not a medical diagnostic tool · Conceptual workflow diagram</text>
+</svg>

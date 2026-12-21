@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D111C" />
+      <stop offset="100%" stop-color="#080A11" />
+    </linearGradient>
+    <radialGradient id="glow1a" cx="0.2" cy="0.2" r="0.6">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow1b" cx="0.85" cy="0.75" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bar1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)" />
+  <rect width="800" height="500" fill="url(#glow1a)" />
+  <rect width="800" height="500" fill="url(#glow1b)" />
+  <!-- Subtle grid -->
+  <g stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M160 0V500M320 0V500M480 0V500M640 0V500" />
+  </g>
+  <!-- Browser / App Frame -->
+  <rect x="64" y="48" width="672" height="404" rx="18" fill="#121622" fill-opacity="0.94" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.2" />
+  <!-- Top Bar -->
+  <rect x="64" y="48" width="672" height="44" rx="18" fill="#171C2B" />
+  <rect x="64" y="74" width="672" height="18" fill="#171C2B" />
+  <line x1="64" y1="92" x2="736" y2="92" stroke="#94A3B8" stroke-opacity="0.14" />
+  <circle cx="90" cy="70" r="5" fill="#F87171" fill-opacity="0.7" />
+  <circle cx="108" cy="70" r="5" fill="#FBBF24" fill-opacity="0.7" />
+  <circle cx="126" cy="70" r="5" fill="#34D399" fill-opacity="0.7" />
+  <rect x="270" y="61" width="260" height="18" rx="9" fill="#0B0E17" stroke="#94A3B8" stroke-opacity="0.14" />
+  <text x="400" y="73" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">career-planner.app / dashboard</text>
+  <!-- Sidebar -->
+  <rect x="64" y="92" width="146" height="360" fill="#0E121D" />
+  <line x1="210" y1="92" x2="210" y2="452" stroke="#94A3B8" stroke-opacity="0.12" />
+  <rect x="84" y="114" width="90" height="10" rx="5" fill="#E2E8F0" fill-opacity="0.8" />
+  <rect x="84" y="142" width="106" height="28" rx="8" fill="#6366F1" fill-opacity="0.2" stroke="#6366F1" stroke-opacity="0.45" />
+  <rect x="96" y="152" width="66" height="8" rx="4" fill="#C7D2FE" />
+  <rect x="84" y="182" width="84" height="8" rx="4" fill="#94A3B8" fill-opacity="0.35" />
+  <rect x="84" y="206" width="94" height="8" rx="4" fill="#94A3B8" fill-opacity="0.28" />
+  <rect x="84" y="230" width="72" height="8" rx="4" fill="#94A3B8" fill-opacity="0.28" />
+  <rect x="84" y="254" width="88" height="8" rx="4" fill="#94A3B8" fill-opacity="0.24" />
+  <!-- Auth Badge -->
+  <rect x="84" y="394" width="106" height="36" rx="10" fill="#171C2B" stroke="#94A3B8" stroke-opacity="0.14" />
+  <circle cx="102" cy="412" r="9" fill="url(#bar1)" />
+  <rect x="118" y="406" width="56" height="6" rx="3" fill="#E2E8F0" fill-opacity="0.7" />
+  <rect x="118" y="416" width="40" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.5" />
+  <!-- Main Area: Skill Match Cards -->
+  <text x="236" y="128" fill="#F8FAFC" font-family="sans-serif" font-size="14" font-weight="600">Career Match &amp; Skill Gap Overview</text>
+  <text x="236" y="146" fill="#64748B" font-family="monospace" font-size="10">ILLUSTRATIVE INTERFACE CONCEPT</text>
+  <!-- Match Card 1 -->
+  <rect x="236" y="166" width="228" height="106" rx="14" fill="#171C2B" stroke="#94A3B8" stroke-opacity="0.14" />
+  <text x="254" y="192" fill="#E2E8F0" font-family="sans-serif" font-size="12" font-weight="600">Career Path Match</text>
+  <rect x="254" y="208" width="192" height="10" rx="5" fill="#0B0E17" />
+  <rect x="254" y="208" width="144" height="10" rx="5" fill="url(#bar1)" />
+  <text x="254" y="242" fill="#94A3B8" font-family="monospace" font-size="10">Matched vs Required Skills</text>
+  <rect x="254" y="252" width="54" height="8" rx="4" fill="#6366F1" fill-opacity="0.45" />
+  <rect x="314" y="252" width="46" height="8" rx="4" fill="#38BDF8" fill-opacity="0.4" />
+  <rect x="366" y="252" width="38" height="8" rx="4" fill="#94A3B8" fill-opacity="0.25" />
+  <!-- Match Card 2 -->
+  <rect x="480" y="166" width="228" height="106" rx="14" fill="#171C2B" stroke="#94A3B8" stroke-opacity="0.14" />
+  <text x="498" y="192" fill="#E2E8F0" font-family="sans-serif" font-size="12" font-weight="600">Skill Gap Analysis</text>
+  <rect x="498" y="210" width="90" height="20" rx="6" fill="#0B0E17" stroke="#34D399" stroke-opacity="0.4" />
+  <text x="543" y="224" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="9">EXISTING</text>
+  <rect x="598" y="210" width="90" height="20" rx="6" fill="#0B0E17" stroke="#38BDF8" stroke-opacity="0.45" />
+  <text x="643" y="224" text-anchor="middle" fill="#7DD3FC" font-family="monospace" font-size="9">MISSING</text>
+  <rect x="498" y="242" width="190" height="8" rx="4" fill="#94A3B8" fill-opacity="0.2" />
+  <rect x="498" y="256" width="142" height="6" rx="3" fill="#94A3B8" fill-opacity="0.15" />
+  <!-- Learning Roadmap -->
+  <rect x="236" y="290" width="472" height="140" rx="14" fill="#171C2B" stroke="#94A3B8" stroke-opacity="0.14" />
+  <text x="256" y="316" fill="#E2E8F0" font-family="sans-serif" font-size="12" font-weight="600">Personalized Learning Roadmap</text>
+  <!-- Stage Nodes -->
+  <line x1="306" y1="362" x2="634" y2="362" stroke="url(#bar1)" stroke-width="2" stroke-opacity="0.6" />
+  <rect x="256" y="334" width="132" height="72" rx="10" fill="#101420" stroke="#6366F1" stroke-opacity="0.5" />
+  <circle cx="274" cy="354" r="6" fill="#6366F1" />
+  <text x="288" y="358" fill="#C7D2FE" font-family="sans-serif" font-size="11" font-weight="600">Beginner</text>
+  <rect x="268" y="372" width="96" height="6" rx="3" fill="#94A3B8" fill-opacity="0.35" />
+  <rect x="268" y="384" width="76" height="6" rx="3" fill="#94A3B8" fill-opacity="0.22" />
+
+  <rect x="406" y="334" width="132" height="72" rx="10" fill="#101420" stroke="#38BDF8" stroke-opacity="0.5" />
+  <circle cx="424" cy="354" r="6" fill="#38BDF8" />
+  <text x="438" y="358" fill="#BAE6FD" font-family="sans-serif" font-size="11" font-weight="600">Intermediate</text>
+  <rect x="418" y="372" width="96" height="6" rx="3" fill="#94A3B8" fill-opacity="0.35" />
+  <rect x="418" y="384" width="84" height="6" rx="3" fill="#94A3B8" fill-opacity="0.22" />
+
+  <rect x="556" y="334" width="132" height="72" rx="10" fill="#101420" stroke="#8B5CF6" stroke-opacity="0.5" />
+  <circle cx="574" cy="354" r="6" fill="#8B5CF6" />
+  <text x="588" y="358" fill="#DDD6FE" font-family="sans-serif" font-size="11" font-weight="600">Advanced</text>
+  <rect x="568" y="372" width="96" height="6" rx="3" fill="#94A3B8" fill-opacity="0.35" />
+  <rect x="568" y="384" width="68" height="6" rx="3" fill="#94A3B8" fill-opacity="0.22" />
+</svg>
